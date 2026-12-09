@@ -1,6 +1,6 @@
 ## README
 
-### Author: Liam Hopkins
+### Authors: Liam Hopkins, Ryan Fryer
 
 ### Generative AI Use
 
